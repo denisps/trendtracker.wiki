@@ -1,4 +1,4 @@
-# Welcome to the Trend Tracker
+# Welcome to the Trend Tracker WiKi
 
 ## Types of trends and meta-tags
 
